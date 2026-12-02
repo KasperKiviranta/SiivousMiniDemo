@@ -1,5 +1,7 @@
 # SiivousJohto — Päivittäisen työnjohdon minidemo
 
+**Kokeile livenä selaimessa:** https://siivousminidemo.onrender.com/ (ei vaadi kirjautumista)
+
 Selaimessa kokeiltava **React + Vite + TypeScript** -minidemo siivousyrityksen päivittäisen työnjohdon ja poikkeustilanteiden hallintaan.
 
 Kaikki sovelluksessa näkyvät kohteet, siivoojat ja yhteystiedot ovat täysin kuvitteellisia. Muutokset tallentuvat paikallisesti selaimen `localStorage`-muistiin, ja alkuperäisen demotilan voi palauttaa milloin tahansa yläpalkin **Palauta demo** -painikkeella.
